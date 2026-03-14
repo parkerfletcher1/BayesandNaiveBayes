@@ -1,0 +1,4 @@
+High,Yes,Frequent,Yes
+Low,No,Rare,No
+Medium,Yes,Frequent,Yes
+High,No,Frequent,Yes
